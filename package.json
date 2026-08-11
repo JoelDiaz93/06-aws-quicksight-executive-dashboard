@@ -1,0 +1,11 @@
+{
+  "name": "aws-quicksight-executive-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/create-dataset.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-quicksight": "^3.0.0"
+  }
+}
